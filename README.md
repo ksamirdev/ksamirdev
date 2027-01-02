@@ -1,23 +1,19 @@
 # 🏄‍♂️ Samir
 
-I’m a full-stack engineer and final-year B.Tech Computer Science (AI/ML) student who enjoys building scalable products, backend systems, and developer tooling.
+I build payment systems and AI tools, mostly in Go, TypeScript and Python. I'm also a final-year B.Tech Computer Science (AI/ML) student.
 
-Previously, I worked as a Backend Engineer at [Sellhub](https://sellhub.cx), where I contributed to scalable backend systems, internal tooling, and platform infrastructure. Before that, I worked with startups like [Mentra](https://mentra.gg) and [Projexa](https://projexa.ai), building production applications, APIs, cloud infrastructure, and developer-focused tools using TypeScript, Go, Node.js, Python, React, AWS, Docker, and PostgreSQL.
+I'm the founding engineer at **SwiftPay**, where I built the payments backend in Go: checkout, refunds, merchant balances and payouts on a double-entry ledger.
 
-Some things I’ve built:
+Before that I worked with startups like [Mentra](https://mentra.gg) and [Projexa](https://projexa.ai).
 
-* [stimio.app](https://stimio.app) — collaborative photo-sharing platform with serverless AWS infrastructure and automatic face grouping
-* [schedify.dev](https://schedify.dev) — open-source task scheduling system with retries, HMAC signing, and timezone-aware scheduling
+## Things I've Built
 
-I’m especially interested in backend architecture, distributed systems, developer experience, AI tooling, and building reliable infrastructure that scales.
-
-## My Open Source Projects
-
-### [Schedy](https://github.com/ksamirdev/schedy)
-A self-hostable, ultra-lightweight HTTP task scheduler for the weird and wonderful automation you want. 
-
-### [Resuma](https://github.com/ksamirdev/resuma)
-Build your resume fast, free, and the right way. Clean, simple, and made to impress recruiters. Fully open source 
+* **[Plaintokens](https://plaintokens.com)** - AI chat for English and Indian languages, running on open-source models
+* **[itchbook](https://github.com/ksamirdev/itchbook)** - rebuilds every stock's order book from raw Nasdaq data at 11.6M messages a second, in Go
+* **[cellular-auth](https://github.com/ksamirdev/cellular-auth)** - card payments in Go that keep getting approved when a server crashes
+* **[Schedy](https://github.com/ksamirdev/schedy)** - self-hosted HTTP task scheduler in a single Go binary
+* **[sync-lyrics](https://github.com/ksamirdev/sync-lyrics)** - time-synced lyrics for Spotify tracks
+* **[Resuma](https://github.com/ksamirdev/resuma)** - free, open-source resume builder
 
 ## 🧰 Languages and Tools
 
